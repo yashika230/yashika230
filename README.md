@@ -1,12 +1,19 @@
 ## 👋Hi there! I'm Yashika
-🎓 Computer Science student | 📊 Aspiring Data Analyst 
+🎓 Computer Science Student | 🤖 Aspiring Data Scientist | ML Enthusiast
 
-🔍 I love turning messy data into meaningful stories using tools like SQL, Excel, and Tableau/PBI.  
-🛠️ **Skills:**  
- - SQL (MySQL)  
- - MS Excel  
- - Tableau & Power BI  
- - Python ( Pandas, Matplotlib)
-   
-🌱 Currently learning: Real-world analytics, storytelling with data, & a little German 🇩🇪
+🔍 I enjoy turning data into actionable insights and building machine learning solutions using Python, SQL, and data visualization.
 
+🛠️ Skills:
+
+- Python (Pandas, NumPy, Matplotlib, Seaborn)
+- SQL (MySQL)
+- Machine Learning (Scikit-learn)
+- Statistics & Data Analysis
+- Power BI
+- Git & GitHub
+
+🚀 Currently building projects in:
+- Machine Learning
+- Data Analysis
+- NLP
+- ML Model Deployment
